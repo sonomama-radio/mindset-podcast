@@ -589,5 +589,16 @@
       <pubDate>Fri, 30 Oct 2026 09:00:00 +0900</pubDate>
       <guid>sonomama-ep-055</guid>
     </item>
+
+    <item>
+      <title>Episode 56｜学び続ける者だけが生き残る</title>
+      <description>学び続ける者だけが生き残るについて話しています。</description>
+      <enclosure
+        url="https://sonomama-radio.github.io/mindset-podcast/episode56.mp3"
+        type="audio/mpeg"
+        length="13929551"/>
+      <pubDate>Sun, 01 Nov 2026 09:00:00 +0900</pubDate>
+      <guid>sonomama-ep-056</guid>
+    </item>
   </channel>
 </rss>

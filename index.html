@@ -45,7 +45,6 @@
     padding: 0 20px 60px;
   }
 
-  /* HERO */
   .hero {
     background: linear-gradient(to bottom, var(--primary-dark), var(--primary));
     color: #fff;
@@ -71,7 +70,6 @@
     line-break: strict;
   }
 
-  /* BRAND LOCKUP (hero, top-left) */
   .hero-brand {
     display: flex;
     align-items: center;
@@ -96,7 +94,6 @@
     .hero-brand .brand-text { height: 13px; }
   }
 
-  /* STEP CARD */
   .step-card {
     background: #fff;
     border-radius: 16px;
@@ -147,7 +144,6 @@
     margin-bottom: 0;
   }
 
-  /* STEP IMAGE */
   .step-img {
     display: block;
     width: 100%;
@@ -163,7 +159,6 @@
     box-shadow: none;
   }
 
-  /* TIP NOTE */
   .step-tip {
     margin: 16px 0 0;
     background: rgba(158, 237, 236, 0.22);
@@ -180,7 +175,6 @@
     font-weight: 700;
   }
 
-  /* CTA BUTTONS */
   .btn-group {
     display: flex;
     flex-direction: column;
@@ -206,7 +200,6 @@
     transform: scale(0.99);
   }
 
-  /* COPY BOX (STEP 6) */
   .copy-box {
     border: 2px dashed var(--primary-mid);
     background: rgba(158, 237, 236, 0.19);
@@ -249,7 +242,60 @@
     line-height: 1.5;
   }
 
-  /* CONTACT */
+  .device-lead {
+    text-align: center;
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--text-main);
+    margin: 0 0 12px;
+  }
+
+  .device-switch {
+    display: flex;
+    gap: 8px;
+    background: #fff;
+    border-radius: 14px;
+    padding: 6px;
+    box-shadow: 0 4px 16px rgba(27, 68, 66, 0.08);
+    margin-bottom: 24px;
+  }
+
+  .device-btn {
+    flex: 1;
+    border: 0;
+    border-radius: 10px;
+    background: transparent;
+    color: var(--text-sub);
+    font-family: inherit;
+    font-size: 15px;
+    font-weight: 700;
+    padding: 12px 8px;
+    cursor: pointer;
+    transition: background 0.15s ease, color 0.15s ease;
+  }
+
+  .device-btn[aria-selected="true"] {
+    background: var(--primary);
+    color: #fff;
+  }
+
+  .device-panel[hidden] {
+    display: none;
+  }
+
+  .device-note {
+    background: #fff4ee;
+    border: 1px solid rgba(246, 156, 118, 0.5);
+    border-radius: 12px;
+    padding: 14px 16px;
+    font-size: 14px;
+    color: var(--text-sub);
+    line-height: 1.8;
+    margin: 0 0 20px;
+    word-break: auto-phrase;
+    line-break: strict;
+  }
+
   .contact-card {
     background: #fff;
     border-radius: 16px;
@@ -296,104 +342,158 @@
     <img class="brand-mark" src="logo-mark-white.png" alt="" loading="lazy" onerror="this.style.display='none'">
     <img class="brand-text" src="logo-text-white.png" alt="SONOMAMA" loading="lazy" onerror="this.style.display='none'">
   </div>
-  <h1>ゼロイチラジオ　マインドセット<br>端末インストール手順</h1>
+  <h1><span class="nw">ゼロイチラジオ</span>　<span class="nw">マインドセット</span><br>端末インストール手順</h1>
   <p>下記の手順にて、<span class="nw">音声プログラムを</span><span class="nw">インストールしてください。</span></p>
 </header>
 
 <main class="container">
 
-  <!-- STEP 1 -->
+  <p class="device-lead">お使いのスマートフォンを選んでください</p>
+  <div class="device-switch" role="tablist">
+    <button type="button" class="device-btn" role="tab" id="tab-iphone" aria-controls="panel-iphone" aria-selected="true">iPhone の方</button>
+    <button type="button" class="device-btn" role="tab" id="tab-android" aria-controls="panel-android" aria-selected="false">Android の方</button>
+  </div>
+
+  <div class="device-panel" id="panel-iphone" role="tabpanel" aria-labelledby="tab-iphone">
+
+  <p class="device-note">iPhone の <span class="nw">YouTube Music</span> アプリでは、追加のボタンが表示されません。iPhone の方は、iPhone に最初から入っている<span class="nw">「Podcast」アプリ</span>でお聴きください。</p>
+
   <section class="step-card">
+    <span class="step-badge">STEP 1</span>
+    <h2 class="step-title">Podcast アプリを開く</h2>
+    <p class="step-desc">紫色のアイコンの<span class="nw">「Podcast」</span>アプリを開きます。見当たらない場合は、下のボタンから入手してください（無料）。</p>
+    <div class="btn-group">
+      <a class="btn-cta" href="https://apps.apple.com/jp/app/podcast/id525463029" target="_blank" rel="noopener">App Store からダウンロード</a>
+    </div>
+  </section>
+
+  <section class="step-card">
+    <span class="step-badge">STEP 2</span>
+    <h2 class="step-title">ライブラリの「…」をタップ</h2>
+    <p class="step-desc">画面下の<span class="nw">「ライブラリ」</span>を開き、右上の<span class="nw">「…」</span>をタップします。</p>
+    <img class="step-img" src="iphone01.jpg" alt="ライブラリ画面の右上にある「…」の位置" loading="lazy" onerror="this.style.display='none'">
+  </section>
+
+  <section class="step-card">
+    <span class="step-badge">STEP 3</span>
+    <h2 class="step-title">「番組をURLでフォロー」を選ぶ</h2>
+    <p class="step-desc">出てきたメニューから<span class="nw">「番組をURLでフォロー…」</span>をタップします。</p>
+    <img class="step-img" src="iphone02.jpg" alt="メニューの「番組をURLでフォロー…」の位置" loading="lazy" onerror="this.style.display='none'">
+  </section>
+
+  <section class="step-card">
+    <span class="step-badge">STEP 4</span>
+    <h2 class="step-title">URLを貼り付けて「フォロー」</h2>
+    <p class="step-desc">まず下の枠をタップすると、URLが自動でコピーされます。</p>
+    <div class="copy-box" role="button" tabindex="0" aria-label="URLをコピー">
+      <p class="copy-label-top">📎 タップして自動コピー</p>
+      <div class="copy-url">https://sonomama-radio.github.io/mindset-podcast/podcast.xml</div>
+      <p class="copy-label-bottom">👆 ここをタップ</p>
+    </div>
+    <p class="step-tip">💡 <b>貼り付け方</b>：Podcast アプリの入力欄を<b>長押し</b>し、出てきた<span class="nw">「<b>ペースト</b>」</span>をタップします。貼り付けたら、<span class="nw"><b>「フォロー」</b></span>をタップしてください。</p>
+    <img class="step-img" src="iphone03.jpg" alt="URLを貼り付けて「フォロー」をタップする画面" loading="lazy" onerror="this.style.display='none'">
+  </section>
+
+  <section class="step-card">
+    <span class="step-badge">STEP 5</span>
+    <h2 class="step-title">ライブラリに表示</h2>
+    <p class="step-desc">ライブラリに<span class="nw">「ゼロイチラジオ　マインドセット」</span>が表示されれば追加成功です。タップすると番組ページが開きます。</p>
+    <img class="step-img" src="iphone04.jpg" alt="ライブラリにゼロイチラジオが表示された画面" loading="lazy" onerror="this.style.display='none'">
+  </section>
+
+  <section class="step-card complete">
+    <span class="step-badge">STEP 6</span>
+    <h2 class="step-title">完了！</h2>
+    <p class="step-desc">番組ページからエピソードを選べば、いつでも音声をお聴きいただけます。新しい回も自動で届きます。</p>
+    <img class="step-img" src="iphone05.jpg" alt="ゼロイチラジオの番組ページ" loading="lazy" onerror="this.style.display='none'">
+  </section>
+
+  </div>
+
+  <div class="device-panel" id="panel-android" role="tabpanel" aria-labelledby="tab-android" hidden>
+
+    <section class="step-card">
     <span class="step-badge">STEP 1</span>
     <h2 class="step-title">YouTube Music を準備</h2>
     <p class="step-desc">まず <span class="nw">YouTube Music</span> アプリをインストールします。下のボタンから入手してください（すでにお持ちの方は <span class="nw">STEP 2</span> へ）。</p>
     <img class="step-img app-icon" src="youtube-music.png" alt="YouTube Music アプリのアイコン" loading="lazy" onerror="this.style.display='none'">
     <div class="btn-group">
-      <a class="btn-cta" href="https://apps.apple.com/jp/app/youtube-music/id1017492454" target="_blank" rel="noopener">App Store からダウンロード</a>
       <a class="btn-cta" href="https://play.google.com/store/apps/details?id=com.google.android.apps.youtube.music" target="_blank" rel="noopener">Google Play で手に入れよう</a>
     </div>
   </section>
 
-  <!-- STEP 2 -->
-  <section class="step-card">
+    <section class="step-card">
     <span class="step-badge">STEP 2</span>
     <h2 class="step-title">ライブラリを開く</h2>
     <p class="step-desc"><span class="nw">YouTube Music</span> アプリを起動し、画面下の<span class="nw">「ライブラリ」</span>をタップします。</p>
     <img class="step-img" src="step01.png" alt="STEP 2 の操作画面" loading="lazy" onerror="this.style.display='none'">
   </section>
 
-  <!-- STEP 3 -->
-  <section class="step-card">
+    <section class="step-card">
     <span class="step-badge">STEP 3</span>
     <h2 class="step-title">ポッドキャストに切り替え</h2>
     <p class="step-desc">上部のメニューから<span class="nw">「ポッドキャスト」</span>をタップします。</p>
     <img class="step-img" src="step02.png" alt="STEP 3 の操作画面" loading="lazy" onerror="this.style.display='none'">
   </section>
 
-  <!-- STEP 4 -->
-  <section class="step-card">
+    <section class="step-card">
     <span class="step-badge">STEP 4</span>
     <h2 class="step-title">ポッドキャストを追加</h2>
     <p class="step-desc">画面の<span class="nw">「＋ ポッドキャストを追加」</span>をタップします。</p>
     <img class="step-img" src="step03.png" alt="STEP 4 の操作画面" loading="lazy" onerror="this.style.display='none'">
   </section>
 
-  <!-- STEP 5 -->
-  <section class="step-card">
+    <section class="step-card">
     <span class="step-badge">STEP 5</span>
     <h2 class="step-title">RSSフィードを選択</h2>
     <p class="step-desc">表示されたメニューから「RSS フィードでポッドキャストを追加する」をタップします。</p>
     <img class="step-img" src="step04.png" alt="STEP 5 の操作画面" loading="lazy" onerror="this.style.display='none'">
   </section>
 
-  <!-- STEP 6 -->
-  <section class="step-card">
+    <section class="step-card">
     <span class="step-badge">STEP 6</span>
     <h2 class="step-title">URLを貼り付ける</h2>
     <p class="step-desc">まず下の枠をタップすると、フィードのURLが自動でコピーされます。</p>
-    <div class="copy-box" id="copyBox" role="button" tabindex="0" aria-label="URLをコピー">
-      <p class="copy-label-top" id="copyLabelTop">📎 タップして自動コピー</p>
-      <div class="copy-url" id="copyUrl">https://sonomama-radio.github.io/mindset-podcast/podcast.xml</div>
+    <div class="copy-box" role="button" tabindex="0" aria-label="URLをコピー">
+      <p class="copy-label-top">📎 タップして自動コピー</p>
+      <div class="copy-url">https://sonomama-radio.github.io/mindset-podcast/podcast.xml</div>
       <p class="copy-label-bottom">👆 ここをタップ</p>
     </div>
     <p class="step-tip">💡 <b>貼り付け方</b>：<span class="nw">YouTube Music</span> の入力欄を<b>長押し</b>し、出てきた「<b>ペースト（貼り付け）</b>」をタップします。</p>
     <img class="step-img" src="step05.png" alt="STEP 6 の操作画面" loading="lazy" onerror="this.style.display='none'">
   </section>
 
-  <!-- STEP 7 -->
-  <section class="step-card">
+    <section class="step-card">
     <span class="step-badge">STEP 7</span>
     <h2 class="step-title">「追加」をタップ</h2>
     <p class="step-desc">入力欄の下にある<span class="nw">「追加」</span>ボタンをタップします。</p>
     <img class="step-img" src="step06.png" alt="STEP 7 の操作画面" loading="lazy" onerror="this.style.display='none'">
   </section>
 
-  <!-- STEP 8 -->
-  <section class="step-card">
+    <section class="step-card">
     <span class="step-badge">STEP 8</span>
     <h2 class="step-title">追加されるまで待つ</h2>
     <p class="step-desc">「ポッドキャストを追加しています」と表示されます。完了まで数分かかることがあります。</p>
     <img class="step-img" src="step07.png" alt="STEP 8 の操作画面" loading="lazy" onerror="this.style.display='none'">
   </section>
 
-  <!-- STEP 9 -->
-  <section class="step-card">
+    <section class="step-card">
     <span class="step-badge">STEP 9</span>
     <h2 class="step-title">ライブラリに表示</h2>
     <p class="step-desc">ライブラリに<span class="nw">「ゼロイチラジオ　マインドセット」</span>が表示されれば追加成功です。</p>
     <img class="step-img" src="step08.png" alt="STEP 9 の操作画面" loading="lazy" onerror="this.style.display='none'">
   </section>
 
-  <!-- STEP 10 -->
-  <section class="step-card complete">
+    <section class="step-card complete">
     <span class="step-badge">STEP 10</span>
     <h2 class="step-title">完了！</h2>
     <p class="step-desc">番組ページで<span class="nw">「ライブラリに保存」</span>をタップすれば完了です。いつでも音声をお聴きいただけます。</p>
     <img class="step-img" src="step09.png" alt="STEP 10 の操作画面" loading="lazy" onerror="this.style.display='none'">
   </section>
 
-  <!-- CONTACT -->
-  <section class="contact-card">
+  </div>
+
+    <section class="contact-card">
     <div class="contact-icon">💬</div>
     <p class="contact-title">ご不明な点がある場合</p>
     <p class="contact-body">件名に「音声プログラムの件」と記載の上、下記までお問い合わせください。</p>
@@ -404,12 +504,8 @@
 
 <script>
   (function () {
-    var box = document.getElementById('copyBox');
-    var labelTop = document.getElementById('copyLabelTop');
-    var urlEl = document.getElementById('copyUrl');
     var defaultText = '📎 タップして自動コピー';
     var successText = '✅ コピーしました！';
-    var revertTimer = null;
 
     function fallbackCopy(text) {
       var ta = document.createElement('textarea');
@@ -422,34 +518,56 @@
       document.body.removeChild(ta);
     }
 
-    function showSuccess() {
-      labelTop.textContent = successText;
-      if (revertTimer) clearTimeout(revertTimer);
-      revertTimer = setTimeout(function () {
-        labelTop.textContent = defaultText;
-      }, 2000);
-    }
+    Array.prototype.forEach.call(document.querySelectorAll('.copy-box'), function (box) {
+      var labelTop = box.querySelector('.copy-label-top');
+      var urlEl = box.querySelector('.copy-url');
+      var revertTimer = null;
 
-    function copyUrl() {
-      var text = urlEl.textContent.trim();
-      if (navigator.clipboard && window.isSecureContext) {
-        navigator.clipboard.writeText(text).then(showSuccess, function () {
+      function showSuccess() {
+        labelTop.textContent = successText;
+        if (revertTimer) clearTimeout(revertTimer);
+        revertTimer = setTimeout(function () {
+          labelTop.textContent = defaultText;
+        }, 2000);
+      }
+
+      function copyUrl() {
+        var text = urlEl.textContent.trim();
+        if (navigator.clipboard && window.isSecureContext) {
+          navigator.clipboard.writeText(text).then(showSuccess, function () {
+            fallbackCopy(text);
+            showSuccess();
+          });
+        } else {
           fallbackCopy(text);
           showSuccess();
-        });
-      } else {
-        fallbackCopy(text);
-        showSuccess();
+        }
       }
+
+      box.addEventListener('click', copyUrl);
+      box.addEventListener('keydown', function (e) {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          copyUrl();
+        }
+      });
+    });
+
+    var tabs = { iphone: document.getElementById('tab-iphone'), android: document.getElementById('tab-android') };
+    var panels = { iphone: document.getElementById('panel-iphone'), android: document.getElementById('panel-android') };
+
+    function show(name) {
+      Object.keys(tabs).forEach(function (key) {
+        var on = key === name;
+        tabs[key].setAttribute('aria-selected', on ? 'true' : 'false');
+        panels[key].hidden = !on;
+      });
     }
 
-    box.addEventListener('click', copyUrl);
-    box.addEventListener('keydown', function (e) {
-      if (e.key === 'Enter' || e.key === ' ') {
-        e.preventDefault();
-        copyUrl();
-      }
-    });
+    tabs.iphone.addEventListener('click', function () { show('iphone'); });
+    tabs.android.addEventListener('click', function () { show('android'); });
+
+    show(/Android/.test(navigator.userAgent || '') ? 'android' : 'iphone');
   })();
 </script>
 

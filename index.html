@@ -53,6 +53,10 @@
     margin-bottom: 32px;
   }
 
+  .hero-top {
+    text-align: left;
+  }
+
   .hero h1 {
     font-size: 22px;
     font-weight: 700;
@@ -71,9 +75,12 @@
   }
 
   .hero-brand {
-    display: flex;
+    display: inline-flex;
     align-items: center;
     gap: 9px;
+    background: #fff;
+    border-radius: 999px;
+    padding: 8px 16px 8px 12px;
     margin-bottom: 28px;
   }
 
@@ -338,9 +345,11 @@
 <body>
 
 <header class="hero">
-  <div class="hero-brand">
-    <img class="brand-mark" src="logo-mark-white.png" alt="" loading="lazy" onerror="this.style.display='none'">
-    <img class="brand-text" src="logo-text-white.png" alt="SONOMAMA" loading="lazy" onerror="this.style.display='none'">
+  <div class="hero-top">
+    <div class="hero-brand">
+      <img class="brand-mark" src="logo-mark.png" alt="" loading="lazy" onerror="this.style.display='none'">
+      <img class="brand-text" src="logo-text.png" alt="SONOMAMA" loading="lazy" onerror="this.style.display='none'">
+    </div>
   </div>
   <h1><span class="nw">ゼロイチラジオ</span>　<span class="nw">マインドセット</span><br>端末インストール手順</h1>
   <p>下記の手順にて、<span class="nw">音声プログラムを</span><span class="nw">インストールしてください。</span></p>
